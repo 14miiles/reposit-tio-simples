@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Site xibata</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">14Miles Beats</div>
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>produtos</li>
+                <li>contato</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="tech-c">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+
+        <div class="list">
+            <div class="item active">
+                <div class="product-img">
+                    <img src="img/disco.avif">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Novo lançamento</p>
+                    <p class="product-name">"Work a lot"</p>
+                    <p class="description">Hoodtrap uk type beat nemzzz e KidWild.</p>
+                    <button class="btn" onclick="scrollToSection()">veja!</button>
+                </div>
+            </div>
+
+
+            <div class="item">
+                <div class="product-img">
+                    <img src="img/teclado.tiff">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Clássico!</p>
+                    <p class="product-name">"Nostalgic"</p>
+                    <p class="description">drill uk type beat pop smoke, central cee e ice spice.</p>
+                    <button class="btn" onclick="scrollToSection()">veja!</button>                </div>
+            </div>
+
+
+            <div class="item">
+                <div class="product-img">
+                    <img src="img/grammy.tiff">
+                </div>
+                <div class="content">
+                    <p class="product-tag">Diferencial!</p>
+                    <p class="product-name">"Ibiza night"</p>
+                    <p class="description">Type beat ibiza, house sample.</p>
+                    <button class="btn" onclick="scrollToSection()">veja!</button>                </div>
+            </div>
+
+        </div>
+
+        <div class="arrows">
+            <button class="arrow-btn" id="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                </svg>
+            </button>
+
+            <button class="arrow-btn" id="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16">
+                    <path
+                        d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z" />
+                </svg>
+            </button>
+
+        </div>
+
+        <div class="indicators">
+            <div class="numbers">01</div>
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+        </div>
+    </main>
+
+    <section  id="produtos" class="section">
+        
+
+            <div class="mini-item">
+                <div class="img-mini">
+                    <img src="img/disco.avif">
+                </div>
+                <div class="content-mini">
+                    <p class="name-mini">"Work a lot"</p>
+                    <p class="description-mini">Hoodtrap uk type beat nemzzz e KidWild.</p>
+            <div class="player">
+                    <button class="play-btn">▶</button>
+                    <div class="bar">
+                    <div class="progress"></div>
+                </div>
+
+                <span class="time">0:00</span>
+
+                <audio src="audios/hoodtrapORG.wav"></audio>
+    
+            </div>
+                </div>
+            </div>
+
+            <div class="mini-itemm">
+                <div class="img-minii">
+                    <img src="img/teclado.tiff">
+                </div>
+                <div class="content-minii">
+                    <p class="name-minii">"Nostalgic"</p>
+                    <p class="description-minii">Drill uk type beat pop Cmoke, Central Cee e Ice Spice</p>
+            <div class="player">
+                    <button class="play-btn">▶</button>
+                    <div class="bar">
+                    <div class="progress"></div>
+                </div>
+
+                <span class="time">0:00</span>
+
+                <audio src="audios/14xd1.wav"></audio>
+    
+            </div>
+        </div>
+    </div>
+
+            <div class="mini-itema">
+                <div class="img-minia">
+                    <img src="img/grammy.tiff">
+                </div>
+                <div class="content-minia">
+                    <p class="name-minia">"Ibiza night"</p>
+                    <p class="description-minia">Type beat Ibiza, house sample</p>
+            <div class="player">
+                    <button class="play-btn">▶</button>
+                    <div class="bar">
+                    <div class="progress"></div>
+                </div>
+
+                <span class="time">0:00</span>
+
+                <audio src="audios/ibiza.wav"></audio>
+    
+            </div>
+        </div>
+    </div>
+
+
+    </section>
+
+
+</body>
+<script src="scripts.js"></script>
+
+</html>
